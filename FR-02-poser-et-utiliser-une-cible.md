@@ -2,7 +2,7 @@
 
 ## Fabrication
 
-Les quatre recettes sont dans la catégorie **Menuiserie** et se font sur n'importe quelle surface. Le marteau, la scie et l'outil d'écriture sont conservés.
+Les quatre recettes sont dans la fenêtre d'artisanat (pas le menu de construction), catégorie **Entraînement**, et se font sur n'importe quelle surface. Le marteau, la scie et l'outil d'écriture sont conservés.
 
 | Recette | Ingrédients |
 |---|---|
@@ -15,7 +15,7 @@ Papiers acceptés : feuille de papier, papier millimétré, brochure, prospectus
 
 ## Pose
 
-Ce sont des meubles déplaçables ordinaires : posez-les depuis l'inventaire, ramassez-les et déplacez-les comme les autres meubles.
+Ce sont des meubles déplaçables ordinaires : posez-les depuis l'inventaire, ramassez-les et déplacez-les comme les autres meubles. Une cible ramassée puis reposée, ou tournée, garde son usure et ses impacts ; le mannequin garde son état d'usure.
 
 - **Cible papier** : sur un mur nord ou ouest. On tire depuis le côté où elle est tournée.
 - **Cible sur pied**, **support à conserves**, **mannequin** : au sol, quatre orientations.
